@@ -72,4 +72,4 @@ lockBtn.addEventListener('click', () => {
     secret.classList.add("hide");
     lockBtn.classList.add("hide");
     statusEl.textContent = "جاهز";
-});script
+});
